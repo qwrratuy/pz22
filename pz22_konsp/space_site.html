@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Солнечная система: гид по планетам</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #0b0f19;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e1b4b);
+            color: #fff;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-bottom: 1px solid #1e293b;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: #38bdf8;
+        }
+        header p {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        nav {
+            background-color: #020617;
+            padding: 0.75rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #1e293b;
+        }
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        nav a:hover {
+            color: #38bdf8;
+            text-decoration: underline;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        section {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+        }
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #1f2937;
+            padding-bottom: 0.5rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 1.25rem;
+        }
+        .card h3 {
+            color: #7dd3fc;
+            margin-bottom: 0.5rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid #1f2937;
+        }
+        th {
+            background-color: #1e293b;
+            color: #38bdf8;
+        }
+        .fact-box {
+            background-color: #1e293b;
+            border-left: 4px solid #38bdf8;
+            padding: 1rem 1.25rem;
+            margin-top: 1rem;
+            border-radius: 0 8px 8px 0;
+        }
+        button {
+            background-color: #0284c7;
+            color: #fff;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 1rem;
+            font-weight: 500;
+        }
+        button:hover {
+            background-color: #0369a1;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Солнечная система: гид по планетам</h1>
+    <p>Краткий обзор устройства нашей звёздной системы, типов планет и главных космических объектов.</p>
+</header>
+
+<nav>
+    <a href="#groups">Группы планет</a>
+    <a href="#comparison">Сравнение</a>
+    <a href="#objects">Другие объекты</a>
+    <a href="#facts">Факты</a>
+</nav>
+
+<main>
+    <section id="groups">
+        <h2>1. Две группы планет</h2>
+        <p>Восемь планет Солнечной системы делятся на две основные категории в зависимости от их состава и расположения.</p>
+        <div class="grid">
+            <div class="card">
+                <h3>Планеты земной группы</h3>
+                <p>Меркурий, Венера, Земля и Марс. Находятся ближе к Солнцу, имеют твёрдую каменистую поверхность, высокую плотность и небольшое число спутников.</p>
+            </div>
+            <div class="card">
+                <h3>Планеты-гиганты</h3>
+                <p>Юпитер, Сатурн, Уран и Нептун. Состоят преимущественно из газов и льда, обладают огромными размерами, системами колец и десятками спутников.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="comparison">
+        <h2>2. Характеристики избранных планет</h2>
+        <p>Сравнение ключевых параметров планет, представляющих разные части Солнечной системы.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Планета</th>
+                    <th>Тип</th>
+                    <th>Главная особенность</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Меркурий</strong></td>
+                    <td>Земная группа</td>
+                    <td>Самая маленькая и близкая к Солнцу планета с резкими перепадами температур.</td>
+                </tr>
+                <tr>
+                    <td><strong>Марс</strong></td>
+                    <td>Земная группа</td>
+                    <td>«Красная планета» с высочайшим вулканом в системе — горой Олимп.</td>
+                </tr>
+                <tr>
+                    <td><strong>Юпитер</strong></td>
+                    <td>Газовый гигант</td>
+                    <td>Крупнейшая планета, известная гигантским штормом — Большим Красным Пятном.</td>
+                </tr>
+                <tr>
+                    <td><strong>Сатурн</strong></td>
+                    <td>Газовый гигант</td>
+                    <td>Обладает самой яркой и сложной системой колец из льда и пыли.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="objects">
+        <h2>3. Малые тела Солнечной системы</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Карликовые планеты</h3>
+                <p>Небесные тела, которые вращаются вокруг Солнца, но не расчистили свою орбиту от других объектов (например, Плутон и Церера).</p>
+            </div>
+            <div class="card">
+                <h3>Астероиды</h3>
+                <p>Каменистые обломки неправильной формы. Большинство из них сосредоточено в Главном поясе между орбитами Марса и Юпитера.</p>
+            </div>
+            <div class="card">
+                <h3>Кометы</h3>
+                <p>Ледяные тела из дальних областей системы. При приближении к Солнцу образуют светящуюся кому и длинный газопылевой хвост.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="facts">
+        <h2>4. Интересный факт о космосе</h2>
+        <p>Нажмите на кнопку ниже, чтобы узнать случайный факт о Солнечной системе:</p>
+        <button onclick="showFact()">Показать факт</button>
+        <div class="fact-box" id="factDisplay">На Солнце приходится около 99,86% всей массы Солнечной системы.</div>
+    </section>
+</main>
+
+<footer>
+    <p>Учебный веб-сайт &bull; Тема: Астрономия и Солнечная система</p>
+</footer>
+
+<script>
+    const facts = [
+        "На Солнце приходится около 99,86% всей массы Солнечной системы.",
+        "Сутки на Венере длиннее её года: оборот вокруг своей оси занимает 243 земных дня, а вокруг Солнца — 225.",
+        "Уран вращается вокруг Солнца «лёжа на боку» — наклон его оси составляет почти 98 градусов.",
+        "Сатурн настолько лёгок для своих размеров, что его средняя плотность меньше плотности воды."
+    ];
+    let currentIndex = 0;
+
+    function showFact() {
+        currentIndex = (currentIndex + 1) % facts.length;
+        document.getElementById("factDisplay").textContent = facts[currentIndex];
+    }
+</script>
+
+</body>
+</html>
